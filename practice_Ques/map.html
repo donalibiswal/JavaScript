@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>map practice</title>
+</head>
+<body>
+    <script>
+        //map
+        let arr = [34,5,66,77,6];
+        let newarr = arr.map((value,index,array)=>{
+            console.log(value,index,array);
+            return value + index;
+        })
+        console.log(newarr);
+
+        //map practice
+        let array = [34,5,66,77,6,1,2,3,4];
+        let n = array.map((x)=>{
+            return x * x;
+        })
+        console.log(n);
+    </script>
+</body>
+</html>
